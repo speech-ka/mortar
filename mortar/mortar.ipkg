@@ -2,5 +2,5 @@ package mortar
 authors = "speech-ka"
 brief = ""
 depends = idrisGL
-modules = Mortar
+modules = Mortar, Mortar.Canvas, Mortar.Geometry, Mortar.Theme, Mortar.Widget
 sourcedir = "src"
