@@ -1,0 +1,6 @@
+package mortar
+authors = "speech-ka"
+brief = ""
+depends = idrisGL
+modules = Mortar
+sourcedir = "src"

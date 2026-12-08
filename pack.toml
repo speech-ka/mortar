@@ -1,0 +1,4 @@
+[custom.all.mortar]
+type = "local"
+path = "mortar"
+ipkg = "mortar.ipkg"

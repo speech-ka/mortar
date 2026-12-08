@@ -1,0 +1,8 @@
+package brick
+authors = "speech-ka"
+brief = ""
+depends = idrisGL, mortar
+modules = Main
+main = Main
+executable = brick
+sourcedir = "src"
